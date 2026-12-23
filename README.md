@@ -65,3 +65,24 @@ partial tests.)
 I'll follow up with the completed Assignments 9–12, a working API-mocking
 fixture app, and the full top-level README.
 # PlaywrightAssignmentDhruvi
+
+---
+
+## Assignments 9–12 (added)
+
+| Assignment | Folder(s) | Run |
+|---|---|---|
+| 9 – Booking flow + refund eligibility | `tests/assignment9`, `pages/assignment9`, `utils/refundPolicy.js` | `npm run test:a9` |
+| 10 – API mocking (sandbox banner, cross-user 403) | `tests/assignment10` (local fixture `server.js` auto-started), `pages/assignment10` | `npm run test:a10` |
+| 11 – POM conversion (before/after) | `tests/assignment11/before`, `tests/assignment11/after`, `pages/assignment11/after` | `npm run test:a11-before` / `test:a11-after` |
+| 12 – Framework concepts, stability, AI governance | `tests/assignment12`, `pages/assignment12` | `npm run test:a12`, `test:smoke`, `test:regression` |
+
+Assignment 12 coverage: search, cart, category filtering, login validation; baseURL from config,
+`@smoke`/`@regression` tags, `fullyParallel`, `retries: 1`, HTML report (`npm run report`),
+strong locators + explicit waits, and the AI-generated-vs-corrected comparison documented at the
+bottom of `tests/assignment12/framework.spec.js`.
+
+Notes
+- Assignment 9 booking tests hit a live third-party demo site (automationintesting.online), whose UI can change; update locators in `pages/assignment9/BookingPage.js` if needed.
+- Assignment 12's valid-login test creates its own throwaway user via the site's API and deletes it afterwards, so no real credentials are stored in the repo.
+- Config fix: the `assignment2` project now points at `tests/assignment1and2`.

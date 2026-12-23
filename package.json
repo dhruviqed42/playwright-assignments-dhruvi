@@ -1,0 +1,31 @@
+{
+  "name": "playwright-assignments-2-12",
+  "version": "1.0.0",
+  "description": "Playwright + Page Object Model coverage for Assignments 2 through 12 (forms, popups, alerts, frames, file handling, table validation, booking flow, API mocking, POM refactor, framework/reporting).",
+  "scripts": {
+    "install:browsers": "npx playwright install",
+
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report",
+
+    "test:a2": "npx playwright test --project=assignment2",
+    "test:a3": "npx playwright test --project=assignment3",
+    "test:a4": "npx playwright test --project=assignment4",
+    "test:a5": "npx playwright test --project=assignment5",
+    "test:a6": "npx playwright test --project=assignment6",
+    "test:a7": "npx playwright test --project=assignment7",
+    "test:a8": "npx playwright test --project=assignment8",
+    "test:a9": "npx playwright test --project=assignment9",
+    "test:a10": "npx playwright test --project=assignment10",
+    "test:a11-before": "npx playwright test --project=assignment11-before",
+    "test:a11-after": "npx playwright test --project=assignment11-after",
+    "test:a12": "npx playwright test --project=assignment12",
+
+    "test:smoke": "npx playwright test --project=assignment12 --grep @smoke",
+    "test:regression": "npx playwright test --project=assignment12 --grep @regression"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "validGuest": {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "email": "jane.doe@example.com",
+    "phone": "01234567890"
+  },
+  "invalidGuest": {
+    "firstName": "",
+    "lastName": "",
+    "email": "not-an-email",
+    "phone": "123"
+  },
+  "refundCases": [
+    {
+      "description": "Cancelled 72 hours before check-in → full refund",
+      "checkIn": "2025-12-20T14:00:00",
+      "cancellation": "2025-12-17T14:00:00",
+      "expectedEligible": true
+    },
+    {
+      "description": "Cancelled exactly 48 hours before check-in → eligible (boundary)",
+      "checkIn": "2025-12-20T14:00:00",
+      "cancellation": "2025-12-18T14:00:00",
+      "expectedEligible": true
+    },
+    {
+      "description": "Cancelled 24 hours before check-in → no refund",
+      "checkIn": "2025-12-20T14:00:00",
+      "cancellation": "2025-12-19T14:00:00",
+      "expectedEligible": false
+    },
+    {
+      "description": "Cancelled at check-in time → no refund",
+      "checkIn": "2025-12-20T14:00:00",
+      "cancellation": "2025-12-20T14:00:00",
+      "expectedEligible": false
+    },
+    {
+      "description": "Cancelled after check-in → no refund",
+      "checkIn": "2025-12-20T14:00:00",
+      "cancellation": "2025-12-21T14:00:00",
+      "expectedEligible": false
+    }
+  ]
+}

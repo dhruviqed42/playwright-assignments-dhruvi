@@ -1,0 +1,2 @@
+This is a sample text file used by Assignment 7 (Form + File Upload).
+It is intentionally small so the upload step in the automated test is fast and deterministic.

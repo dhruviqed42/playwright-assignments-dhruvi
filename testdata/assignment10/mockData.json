@@ -1,0 +1,31 @@
+{
+  "sandboxEventsResponse": {
+    "sandbox": true,
+    "events": [
+      { "id": 1, "name": "Tech Summit 2025", "date": "2025-12-15" },
+      { "id": 2, "name": "Design Workshop", "date": "2025-12-18" }
+    ]
+  },
+  "productionEventsResponse": {
+    "sandbox": false,
+    "events": [
+      { "id": 1, "name": "Tech Summit 2025", "date": "2025-12-15" }
+    ]
+  },
+  "emptyEventsResponse": {
+    "sandbox": false,
+    "events": []
+  },
+  "ownerBooking": {
+    "id": 42,
+    "guestName": "Alice Owner",
+    "room": "Deluxe Suite",
+    "checkIn": "2025-12-20"
+  },
+  "otherUserBooking": {
+    "id": 99,
+    "guestName": "Bob Other",
+    "room": "Standard",
+    "checkIn": "2025-12-22"
+  }
+}

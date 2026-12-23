@@ -1,0 +1,21 @@
+{
+  "partialMatchKeyword": {
+    "description": "Partial match - lowercase substring of a real product name",
+    "keyword": "dress",
+    "expectSubstringInAllResults": "dress"
+  },
+  "caseSensitivityKeyword": {
+    "description": "Same keyword, uppercase - results should be identical to the lowercase search",
+    "keyword": "DRESS",
+    "expectSubstringInAllResults": "dress"
+  },
+  "exactProductKeyword": {
+    "description": "Exact well-known product name on this catalog",
+    "keyword": "Blue Top",
+    "expectSubstringInAllResults": "top"
+  },
+  "noResultsKeyword": {
+    "description": "Nonsense keyword that should not match any product",
+    "keyword": "zzz_no_such_product_xyz123"
+  }
+}

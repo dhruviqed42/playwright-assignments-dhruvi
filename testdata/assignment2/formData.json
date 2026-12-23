@@ -1,0 +1,44 @@
+{
+  "validSubmission": {
+    "description": "All required fields filled correctly",
+    "firstName": "Asha",
+    "lastName": "Verma",
+    "email": "asha.verma@example.com",
+    "gender": "Female",
+    "mobile": "9876543210",
+    "state": "NCR",
+    "city": "Delhi"
+  },
+  "validSubmissionAlt": {
+    "description": "Alternate valid data set (male, different state/city)",
+    "firstName": "Rohan",
+    "lastName": "Iyer",
+    "email": "rohan.iyer@example.com",
+    "gender": "Male",
+    "mobile": "9123456780",
+    "state": "Uttar Pradesh",
+    "city": "Agra"
+  },
+  "missingFirstName": {
+    "description": "Required First Name left empty",
+    "lastName": "Verma",
+    "email": "asha.verma@example.com",
+    "gender": "Female",
+    "mobile": "9876543210"
+  },
+  "missingMobile": {
+    "description": "Required Mobile Number left empty",
+    "firstName": "Asha",
+    "lastName": "Verma",
+    "email": "asha.verma@example.com",
+    "gender": "Female"
+  },
+  "invalidEmailFormat": {
+    "description": "Malformed email address",
+    "firstName": "Asha",
+    "lastName": "Verma",
+    "email": "not-an-email",
+    "gender": "Female",
+    "mobile": "9876543210"
+  }
+}

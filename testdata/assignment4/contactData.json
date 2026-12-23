@@ -1,0 +1,21 @@
+{
+  "validContact": {
+    "description": "All required fields filled with valid data",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "subject": "Question about an order",
+    "message": "Hi team, I'd like to know the expected delivery time for my recent order. Thanks!"
+  },
+  "missingRequiredFields": {
+    "description": "Name and message left empty (both required)",
+    "email": "priya.sharma@example.com",
+    "subject": "Question about an order"
+  },
+  "invalidEmailFormat": {
+    "description": "Malformed email address",
+    "name": "Priya Sharma",
+    "email": "priya.sharma-not-an-email",
+    "subject": "Question about an order",
+    "message": "This message has an invalid email attached to it."
+  }
+}

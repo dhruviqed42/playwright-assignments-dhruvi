@@ -1,0 +1,2 @@
+This is the REPLACEMENT file. If the UI reflects this file's name instead of the original,
+the "upload + replace" flow worked correctly.
